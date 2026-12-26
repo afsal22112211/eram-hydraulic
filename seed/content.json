@@ -1,0 +1,1545 @@
+{
+ "docs": {
+  "settings": {
+   "name": "Eram Hydraulics",
+   "logo": "/uploads/logo.png",
+   "logoWhite": "/uploads/logo-white.png",
+   "icon": "/uploads/icon.png",
+   "phones": [
+    "+966 13 837 4439",
+    "+966 13 808 7776"
+   ],
+   "email": "info@eramhydraulics.com",
+   "notifyEmail": "",
+   "whatsapp": "",
+   "address": "PB NO: 95589, 148th Cross Road, 67th Street, 2nd Industrial City, Dammam 3195, KSA",
+   "addressLines": [
+    "PB NO: 95589, 148th Cross Road,",
+    "67th Street, 2nd Industrial City,",
+    "Dammam 3195, KSA"
+   ],
+   "postal": {
+    "street": "148th Cross Road, 67th Street, 2nd Industrial City",
+    "city": "Dammam",
+    "region": "Eastern Province",
+    "postalCode": "3195",
+    "country": "SA"
+   },
+   "hours": "",
+   "mapUrl": "https://www.google.com/maps/search/?api=1&query=Eram+Hydraulics+2nd+Industrial+City+Dammam",
+   "mapEmbed": "https://www.google.com/maps?q=Eram+Hydraulics+2nd+Industrial+City+Dammam&output=embed",
+   "socials": [
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/eramhydraulics/"
+    },
+    {
+     "platform": "facebook",
+     "url": "https://www.facebook.com/eramhydraulics/"
+    },
+    {
+     "platform": "linkedin",
+     "url": "https://www.linkedin.com/company/eramhydraulics/"
+    }
+   ],
+   "nav": [
+    {
+     "label": "Home",
+     "href": "/",
+     "menu": "none"
+    },
+    {
+     "label": "About us",
+     "href": "/about",
+     "menu": "none"
+    },
+    {
+     "label": "Our products",
+     "href": "/products",
+     "menu": "products"
+    },
+    {
+     "label": "Services",
+     "href": "/services",
+     "menu": "services"
+    },
+    {
+     "label": "Gallery",
+     "href": "/gallery",
+     "menu": "none"
+    },
+    {
+     "label": "Contact us",
+     "href": "/contact",
+     "menu": "none"
+    }
+   ],
+   "footerTitle": "One stop shop for hydraulics",
+   "footerText": "Hydraulic, pneumatic and lubrication solutions for the Marine, Oil & Gas, Industrial and Mobile Hydraulics sectors across the Middle East.",
+   "footerLinks": [
+    {
+     "label": "Home",
+     "href": "/"
+    },
+    {
+     "label": "About our company",
+     "href": "/about"
+    },
+    {
+     "label": "Our products",
+     "href": "/products"
+    },
+    {
+     "label": "Services",
+     "href": "/services"
+    },
+    {
+     "label": "Gallery",
+     "href": "/gallery"
+    },
+    {
+     "label": "Contact us",
+     "href": "/contact"
+    }
+   ],
+   "copyright": "Eram Hydraulics. All rights reserved.",
+   "groupLabel": "Part of Eram Holdings",
+   "groupUrl": "https://www.eramholdings.com"
+  },
+  "seo": {
+   "siteUrl": "https://www.eramhydraulics.com",
+   "titleSuffix": "Eram Hydraulics",
+   "description": "Eram Hydraulics: hydraulic, pneumatic and lubrication solutions from Dammam, Saudi Arabia. ISO 9001-2015 certified.",
+   "ogImage": "/uploads/facility.jpg",
+   "indexing": true,
+   "googleVerification": "",
+   "bingVerification": "",
+   "gaId": ""
+  },
+  "shared": {
+   "ctaSmall": "Work with Eram Hydraulics",
+   "ctaButton": "Get in touch",
+   "capabilities": [
+    {
+     "icon": "droplets",
+     "title": "Hydraulic Solutions",
+     "text": "Supply, engineering, troubleshooting, repair and maintenance of hydraulic systems and components.",
+     "href": "/services"
+    },
+    {
+     "icon": "compass",
+     "title": "Design & Fabrication",
+     "text": "Engineering support for hydraulic systems, assemblies, fabrication and customized solutions.",
+     "href": "/products"
+    },
+    {
+     "icon": "hardhat",
+     "title": "Installation & Commissioning",
+     "text": "Installation, commissioning and on-site technical support for hydraulic applications.",
+     "href": "/services/onsite-installation"
+    },
+    {
+     "icon": "wrench",
+     "title": "Repair & Maintenance",
+     "text": "Service and maintenance support designed to improve equipment reliability and operating life.",
+     "href": "/services/pump-motor-valve-repair"
+    },
+    {
+     "icon": "wind",
+     "title": "Pneumatics",
+     "text": "Components and engineering support for pneumatic systems and industrial applications.",
+     "href": "/products"
+    },
+    {
+     "icon": "fuel",
+     "title": "Lubrication Systems",
+     "text": "Lubrication products and solutions supporting industrial equipment and maintenance requirements.",
+     "href": "/products"
+    }
+   ],
+   "sectors": [
+    {
+     "title": "Offshore & Onshore",
+     "items": [
+      "Cantilever skidding",
+      "Jacking up systems",
+      "Mast raise",
+      "Iron roughnecks",
+      "BOP hoists & winches",
+      "Coil tubing units",
+      "Pipe handling",
+      "Wire line units",
+      "Snubbing units"
+     ]
+    },
+    {
+     "title": "Marine Hydraulics",
+     "items": [
+      "Remote cargo valve control",
+      "Deck machinery",
+      "Cargo cranes",
+      "Hose handling cranes",
+      "Davits",
+      "Dredgers",
+      "Marine loading arms",
+      "Pipe & cable laying barges"
+     ]
+    },
+    {
+     "title": "Industrial Hydraulics",
+     "items": [
+      "Rolling mills",
+      "Continuous casting",
+      "Electric arc furnaces",
+      "Pipe mills",
+      "Smelting plants",
+      "Extrusion presses",
+      "Injection moulding",
+      "Cement plants"
+     ]
+    },
+    {
+     "title": "Mobile Hydraulics",
+     "items": [
+      "Aerial lift platforms",
+      "Mobile cranes",
+      "Earth movers",
+      "Compactors",
+      "Piling machines",
+      "Truck mounted cranes",
+      "Tipper trucks",
+      "Mining equipment"
+     ]
+    }
+   ],
+   "agencies": [
+    {
+     "name": "Walvoil",
+     "logo": "/uploads/agency-2.png",
+     "url": ""
+    },
+    {
+     "name": "GroupVH",
+     "logo": "/uploads/agency-3.png",
+     "url": ""
+    },
+    {
+     "name": "Ryco",
+     "logo": "/uploads/agency-4.png",
+     "url": ""
+    },
+    {
+     "name": "MP Filtri",
+     "logo": "/uploads/agency-5.png",
+     "url": ""
+    },
+    {
+     "name": "OMFB",
+     "logo": "/uploads/agency-6.png",
+     "url": ""
+    },
+    {
+     "name": "Sun Hydraulics",
+     "logo": "/uploads/agency-7.png",
+     "url": ""
+    }
+   ],
+   "steps": [
+    {
+     "title": "Tell us",
+     "text": "Send the equipment details, the fault or the job, and your dates."
+    },
+    {
+     "title": "Assess",
+     "text": "We inspect the component or visit the system on site."
+    },
+    {
+     "title": "Carry out",
+     "text": "The work is done in our workshop or at your location."
+    },
+    {
+     "title": "Return",
+     "text": "Equipment is checked and handed back, ready for service."
+    }
+   ],
+   "stepsHead": {
+    "label": "How it works",
+    "title": "From first call to back in service"
+   },
+   "detail": {
+    "overviewLabel": "Overview",
+    "scopeLabel": "Scope",
+    "scopeTitle": "What it covers",
+    "faqLabel": "Questions",
+    "faqTitle": "Frequently asked",
+    "relatedLabel": "Related",
+    "relatedTitle": "You may also need",
+    "quoteButton": "Request a quote"
+   }
+  },
+  "home": {
+   "seo": {
+    "title": "Eram Hydraulics | Hydraulic Services & Products in Dammam",
+    "description": "Hydraulic, pneumatic and lubrication solutions from Dammam, Saudi Arabia: cylinders, power units, repair, flushing, hoses and seals. ISO 9001-2015 certified.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "Eram Hydraulics",
+    "title": "One stop shop for all your hydraulics",
+    "rotating": [
+     "Engineered to perform.",
+     "Repaired to last.",
+     "Commissioned on site.",
+     "Built in Dammam."
+    ],
+    "text": "Hydraulic, pneumatic and lubrication solutions for the Marine, Oil & Gas, Industrial and Mobile Hydraulics sectors across the Middle East.",
+    "slides": [
+     {
+      "image": "/uploads/platform.jpg"
+     },
+     {
+      "image": "/uploads/lathe.jpg"
+     },
+     {
+      "image": "/uploads/mast.jpg"
+     },
+     {
+      "image": "/uploads/sunset.jpg"
+     },
+     {
+      "image": "/uploads/machine.jpg"
+     }
+    ],
+    "button1": {
+     "label": "Explore services",
+     "href": "/services"
+    },
+    "button2": {
+     "label": "Get in touch",
+     "href": "/contact"
+    },
+    "badgeTop": "ISO",
+    "badgeText": "9001-2015 Certified"
+   },
+   "metrics": [
+    {
+     "value": "4",
+     "label": "Sectors served"
+    },
+    {
+     "value": "10",
+     "label": "Service lines"
+    },
+    {
+     "value": "6",
+     "label": "Agencies"
+    },
+    {
+     "value": "35",
+     "label": "Group companies"
+    },
+    {
+     "value": "9001",
+     "label": "ISO certified"
+    }
+   ],
+   "about": {
+    "show": true,
+    "label": "About us",
+    "title": "Fluid power, from drawing board to site",
+    "paragraphs": [
+     "Eram Hydraulics is an ISO 9001-2015 Certified Company that offers the most comprehensive range of hydraulic, pneumatic, lubrication supply, and engineering services to the Marine, Oil & Gas, Industrial, and Mobile Hydraulics sectors across the Middle East.",
+     "Eram Hydraulics specializes in hydraulic fluid power transmission and general engineering, providing expertise in sales and marketing, design and fabrication, installation and commissioning, on-site hydraulic services, and repair and maintenance."
+    ],
+    "image": "/uploads/facility.jpg",
+    "imageAlt": "The Eram Hydraulics facility in Second Industrial City, Dammam",
+    "facts": [
+     {
+      "value": "ISO 9001",
+      "label": "2015 certified company"
+     },
+     {
+      "value": "Dammam",
+      "label": "Second Industrial City"
+     }
+    ],
+    "button": {
+     "label": "Our profile",
+     "href": "/about"
+    },
+    "link": {
+     "label": "See the facility",
+     "href": "/gallery"
+    }
+   },
+   "capabilities": {
+    "show": true,
+    "label": "Capabilities",
+    "title": "Six disciplines, one workshop",
+    "text": "Hydraulic equipment: manufacture and services"
+   },
+   "facility": {
+    "show": true,
+    "label": "Our facility",
+    "title": "State of the art, in the heart of Dammam's industry",
+    "text": "Our state-of-the-art facility in Dammam's Second Industrial City is among the best in the field of hydraulics in the Eastern Province. We proudly support nearly all major companies across various industries in the Kingdom of Saudi Arabia.",
+    "image": "/uploads/g16.jpg",
+    "imageAlt": "The Eram Hydraulics workshop floor with overhead crane",
+    "caption": "Workshop floor, Dammam",
+    "button1": {
+     "label": "View the gallery",
+     "href": "/gallery"
+    },
+    "button2": {
+     "label": "Plan a visit",
+     "href": "/contact"
+    }
+   },
+   "agencies": {
+    "show": true,
+    "label": "Agencies and distributors",
+    "title": "The names behind our supply",
+    "text": "Valves, piston units, hoses, filtration and hydraulic components from the manufacturers we represent."
+   },
+   "sectors": {
+    "show": true,
+    "label": "Area of services",
+    "title": "Four sectors, across the Middle East",
+    "text": "From our base in Dammam we support equipment offshore, at sea, on the plant floor and on the move.",
+    "globeSmall": "Headquarters",
+    "globeTitle": "Saudi Arabia",
+    "globeText": "Dammam"
+   },
+   "work": {
+    "show": true,
+    "label": "What we do",
+    "title": "Services and products",
+    "text": "10 service lines · 5 core product lines",
+    "featured": "hydraulic-cylinder",
+    "featuredTitle": "Overhauling, repair and re-certification of mast and sub raise cylinders",
+    "featuredText": "Mast and sub raise cylinders carry the rig every time it goes up or comes down.",
+    "side": [
+     {
+      "service": "heavy-rig-equipment-overhauling"
+     },
+     {
+      "service": "onsite-installation"
+     },
+     {
+      "service": "pump-motor-valve-repair"
+     }
+    ],
+    "productsTitle": "Our products",
+    "galleryTitle": "From the gallery"
+   },
+   "cta": {
+    "show": true,
+    "watermark": "Let's build",
+    "title": "Bring us the problem. We'll bring the pressure.",
+    "text": "New system, urgent repair or a part nobody stocks: tell us about the equipment and our team will take it from there.",
+    "image": "/uploads/weld.jpg",
+    "button": "Get in touch",
+    "links": [
+     {
+      "label": "Cylinder repair",
+      "href": "/services/hydraulic-cylinder"
+     },
+     {
+      "label": "HPU overhauling",
+      "href": "/services/hpu-overhauling"
+     },
+     {
+      "label": "Custom seals",
+      "href": "/services/hydraulic-seals"
+     },
+     {
+      "label": "Rental",
+      "href": "/services/rental"
+     },
+     {
+      "label": "Gallery",
+      "href": "/gallery"
+     }
+    ]
+   }
+  },
+  "about": {
+   "seo": {
+    "title": "About Us: ISO 9001 Certified Hydraulics Company",
+    "description": "About Eram Hydraulics, an ISO 9001-2015 certified hydraulics company in Dammam and part of Eram Holdings.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "About us",
+    "title": "About Eram Hydraulics",
+    "text": "One stop shop for all your hydraulics, pneumatics & lubrication solutions.",
+    "image": "/uploads/facility.jpg"
+   },
+   "kpis": [
+    {
+     "value": "ISO 9001-2015",
+     "label": "Certified company"
+    },
+    {
+     "value": "Dammam",
+     "label": "Second Industrial City"
+    },
+    {
+     "value": "Eram Holdings",
+     "label": "Part of the group"
+    }
+   ],
+   "profile": {
+    "label": "Who we are",
+    "title": "Hydraulics is our whole business",
+    "paragraphs": [
+     "Eram Hydraulics is an ISO 9001-2015 Certified Company that offers the most comprehensive range of hydraulic, pneumatic, lubrication supply, and engineering services to the Marine, Oil & Gas, Industrial, and Mobile Hydraulics sectors across the Middle East.",
+     "Eram Hydraulics specializes in hydraulic fluid power transmission and general engineering, providing expertise in sales and marketing, design and fabrication, installation and commissioning, on-site hydraulic services, and repair and maintenance.",
+     "Eram Hydraulics is a part of Eram Holdings, a leading business conglomerate comprising 35 companies operating in diverse sectors, including Oil and Gas, Power, Construction, Manufacturing, Travel, Healthcare, IT, Automotive, Training, and Education."
+    ]
+   },
+   "capabilities": {
+    "label": "Our capabilities",
+    "title": "What we build and overhaul",
+    "items": [
+     {
+      "label": "HPU",
+      "href": "/services/hpu-overhauling"
+     },
+     {
+      "label": "Mobile filtration units",
+      "href": "/services/hydraulic-oil-filtration"
+     },
+     {
+      "label": "Powerpacks",
+      "href": "/products/hydraulic-power-unit"
+     },
+     {
+      "label": "Road blocker",
+      "href": "/products"
+     },
+     {
+      "label": "Dock leveller",
+      "href": "/products"
+     },
+     {
+      "label": "Pipe crushing unit",
+      "href": "/products"
+     },
+     {
+      "label": "Hydraulic cylinders",
+      "href": "/products/hydraulic-cylinders"
+     },
+     {
+      "label": "Overhauling, repair, re-certification of mast and sub raise cylinders",
+      "href": "/services/hydraulic-cylinder"
+     },
+     {
+      "label": "Heavy rig equipment overhauling",
+      "href": "/services/heavy-rig-equipment-overhauling"
+     },
+     {
+      "label": "Hydraulic power unit",
+      "href": "/products/hydraulic-power-unit"
+     }
+    ]
+   },
+   "facility": {
+    "label": "The facility",
+    "title": "Second Industrial City, Dammam",
+    "text": "Our state-of-the-art facility in Dammam's Second Industrial City is among the best in the field of hydraulics in the Eastern Province. We proudly support nearly all major companies across various industries in the Kingdom of Saudi Arabia.",
+    "image": "/uploads/g17.jpg",
+    "imageAlt": "Workshop with jib crane at the Dammam facility",
+    "button": {
+     "label": "View the gallery",
+     "href": "/gallery"
+    }
+   },
+   "disciplines": {
+    "label": "Disciplines",
+    "title": "Six ways we support your equipment"
+   },
+   "sectors": {
+    "label": "Area of services",
+    "title": "Where our hydraulics work"
+   },
+   "agencies": {
+    "label": "Agencies and distributors",
+    "title": "Manufacturers we represent",
+    "text": "We supply and support hydraulic components from six specialist brands."
+   },
+   "ctaTitle": "Tell us about your equipment"
+  },
+  "products": {
+   "seo": {
+    "title": "Hydraulic Products: Cylinders, Power Units & Hoses",
+    "description": "Hydraulic cylinders, power units, control panels, custom manifolds and hydraulic hose from Eram Hydraulics, Dammam.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "Our products",
+    "title": "Built, assembled and supplied for fluid power",
+    "text": "Cylinders, power units, control panels, manifolds and hoses, with the components that keep them running.",
+    "image": "/uploads/press.jpg"
+   },
+   "core": {
+    "label": "Core products",
+    "title": "Made to fit your system"
+   },
+   "ask": {
+    "label": "Something else?",
+    "title": "Built to your drawing",
+    "text": "Send us the load, stroke, pressure or a sketch, and we will tell you what we can make.",
+    "button": "Ask us"
+   },
+   "equipment": {
+    "label": "Engineered equipment",
+    "title": "Designed and manufactured by us",
+    "items": [
+     {
+      "title": "Hydraulic power units",
+      "text": "HPUs and power packs with an engine or electric motor drive.",
+      "image": "/uploads/pi-hpu.jpg"
+     },
+     {
+      "title": "Mobile filtration units",
+      "text": "Portable units that filter hydraulic oil at the machine.",
+      "image": "/uploads/pi-filter.jpg"
+     },
+     {
+      "title": "Road blocker",
+      "text": "Hydraulically operated barriers for controlled vehicle access.",
+      "image": "/uploads/pi-road.jpg"
+     },
+     {
+      "title": "Dock leveller",
+      "text": "Bridges the gap between the loading dock and the vehicle.",
+      "image": "/uploads/pi-dock.jpg"
+     }
+    ],
+    "note": "We also build pipe crushing units.",
+    "noteLink": "Ask for details"
+   },
+   "supply": {
+    "label": "Supply range",
+    "title": "Components and consumables",
+    "items": [
+     {
+      "title": "Pumps and motors",
+      "image": "/uploads/pi3.jpg",
+      "home": true
+     },
+     {
+      "title": "Directional control valves",
+      "image": "/uploads/pi11.jpg",
+      "home": true
+     },
+     {
+      "title": "Mobile control valves",
+      "image": "/uploads/pi6.jpg",
+      "home": true
+     },
+     {
+      "title": "Hydraulic seals",
+      "image": "/uploads/pi5.jpg",
+      "home": true
+     },
+     {
+      "title": "Filter elements",
+      "image": "/uploads/pi9.jpg",
+      "home": true
+     },
+     {
+      "title": "Filter housings",
+      "image": "/uploads/pi4.jpg",
+      "home": false
+     },
+     {
+      "title": "Lubrication systems",
+      "image": "/uploads/pi10.jpg",
+      "home": false
+     },
+     {
+      "title": "Pneumatic components",
+      "image": "/uploads/pi14.jpg",
+      "home": false
+     },
+     {
+      "title": "Air compressors",
+      "image": "/uploads/pi13.jpg",
+      "home": false
+     }
+    ]
+   },
+   "ctaTitle": "Need a product built to your drawing?"
+  },
+  "services": {
+   "seo": {
+    "title": "Hydraulic Repair & Overhaul Services in Saudi Arabia",
+    "description": "Ten hydraulic service lines: cylinder overhaul, HPU overhaul, rig equipment, installation, flushing, filtration, repair, hoses, seals and rental.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "Services",
+    "title": "Keeping hydraulic equipment at work",
+    "text": "Overhauling, repair, flushing, filtration, hoses, seals and rental, in our workshop or on your site.",
+    "image": "/uploads/install.jpg"
+   },
+   "kpis": [
+    {
+     "value": "10",
+     "label": "Service lines"
+    },
+    {
+     "value": "Workshop and on site",
+     "label": "How we work"
+    },
+    {
+     "value": "4",
+     "label": "Sectors served"
+    }
+   ],
+   "all": {
+    "label": "What we offer",
+    "title": "Ten service lines"
+   },
+   "sectors": {
+    "label": "Area of services",
+    "title": "Sectors and applications"
+   },
+   "ctaTitle": "Equipment down? Talk to us."
+  },
+  "gallery": {
+   "seo": {
+    "title": "Gallery: Our Workshop and Team in Dammam",
+    "description": "Photos of the Eram Hydraulics facility, workshop, products and team in Dammam.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "Gallery",
+    "title": "Inside Eram Hydraulics",
+    "text": "The facility, the workshop, the equipment and the people behind it.",
+    "image": "/uploads/g16.jpg"
+   },
+   "categories": [
+    {
+     "id": "facility",
+     "label": "Facility"
+    },
+    {
+     "id": "workshop",
+     "label": "Workshop"
+    },
+    {
+     "id": "products",
+     "label": "Products"
+    },
+    {
+     "id": "team",
+     "label": "Our team"
+    },
+    {
+     "id": "field",
+     "label": "Sectors"
+    }
+   ],
+   "ctaTitle": "Come and see the workshop"
+  },
+  "contact": {
+   "seo": {
+    "title": "Contact Us: Hydraulics Workshop in Dammam",
+    "description": "Contact Eram Hydraulics in Second Industrial City, Dammam: phone, email, address and enquiry form.",
+    "image": "",
+    "noindex": false
+   },
+   "hero": {
+    "label": "Reach us",
+    "title": "Contact",
+    "text": "Tell us what you are working on. Our team in Dammam will help you find the right part, repair or system.",
+    "image": "/uploads/assembly.jpg"
+   },
+   "help": {
+    "label": "Talk to us",
+    "title": "How we can help",
+    "text": "For quotes and repairs, include the equipment type, the make or model if you have it, and where it is located."
+   },
+   "officeLabel": "Head office and workshop",
+   "form": {
+    "label": "Enquiry",
+    "title": "Send a message",
+    "types": [
+     "General enquiry",
+     "Product quote",
+     "Service or repair",
+     "Rental",
+     "Site visit"
+    ],
+    "button": "Send enquiry",
+    "note": "We store your details only to answer your enquiry.",
+    "success": "Thank you. Your enquiry has reached our team in Dammam."
+   },
+   "visit": {
+    "label": "Visit",
+    "title": "Find us in Dammam",
+    "text": "67th Street, 2nd Industrial City",
+    "image": "/uploads/facility.jpg",
+    "imageAlt": "The Eram Hydraulics building"
+   }
+  }
+ },
+ "items": [
+  {
+   "type": "service",
+   "slug": "hydraulic-cylinder",
+   "sort": 0,
+   "data": {
+    "title": "Hydraulic Cylinder",
+    "summary": "Overhauling, repair and re-certification of mast and sub raise cylinders.",
+    "icon": "cylinder",
+    "image": "/uploads/machine.jpg",
+    "imageAlt": "Hydraulic Cylinder",
+    "heroImage": "/uploads/machine.jpg",
+    "overview": "Mast and sub raise cylinders carry the rig every time it goes up or comes down. We overhaul, repair and re-certify them, along with hydraulic cylinders used across marine, industrial and mobile equipment.",
+    "body": [],
+    "scope": [
+     "Overhauling of mast raise cylinders",
+     "Overhauling of sub raise cylinders",
+     "Repair of hydraulic cylinders",
+     "Re-certification"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic cylinder",
+    "seo": {
+     "title": "Hydraulic Cylinder Repair & Overhaul, Dammam",
+     "description": "Overhauling, repair and re-certification of mast and sub raise cylinders. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "hpu-overhauling",
+   "sort": 1,
+   "data": {
+    "title": "HPU Overhauling",
+    "summary": "Overhaul of hydraulic power units, from pump and motor to valves and reservoir.",
+    "icon": "gauge",
+    "image": "/uploads/pi-hpu.jpg",
+    "imageAlt": "HPU Overhauling",
+    "heroImage": "/uploads/plant.jpg",
+    "overview": "A hydraulic power unit is only as reliable as its weakest component. We overhaul the unit as a complete system, so pump, motor, valves, filtration and controls work together when it goes back into service.",
+    "body": [],
+    "scope": [
+     "Pump and motor overhaul",
+     "Valve and manifold servicing",
+     "Seal, hose and filter replacement",
+     "Testing before return to service"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about HPU overhauling",
+    "seo": {
+     "title": "HPU Overhauling in Dammam, Saudi Arabia",
+     "description": "Overhaul of hydraulic power units, from pump and motor to valves and reservoir. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "heavy-rig-equipment-overhauling",
+   "sort": 2,
+   "data": {
+    "title": "Heavy Rig Equipment Overhauling",
+    "summary": "Overhauling hydraulic equipment for drilling and workover rigs.",
+    "icon": "construction",
+    "image": "/uploads/mast.jpg",
+    "imageAlt": "Heavy Rig Equipment Overhauling",
+    "heroImage": "/uploads/desert.jpg",
+    "overview": "Rig downtime is expensive. We overhaul the hydraulic equipment that drilling and workover operations depend on, onshore and offshore.",
+    "body": [],
+    "scope": [
+     "Cantilever skidding and jacking systems",
+     "Mast raise systems",
+     "Iron roughnecks",
+     "BOP hoists and winches",
+     "Pipe handling equipment",
+     "Coil tubing, wire line and snubbing units"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about heavy rig equipment overhauling",
+    "seo": {
+     "title": "Heavy Rig Equipment Overhauling, Dammam",
+     "description": "Overhauling hydraulic equipment for drilling and workover rigs. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "onsite-installation",
+   "sort": 3,
+   "data": {
+    "title": "Onsite Installation",
+    "summary": "Installation, commissioning and technical support at your site.",
+    "icon": "hardhat",
+    "image": "/uploads/install.jpg",
+    "imageAlt": "Onsite Installation",
+    "heroImage": "/uploads/install.jpg",
+    "overview": "Our team brings hydraulic engineering to the equipment. We install and commission hydraulic systems on site and support your people while the system starts up.",
+    "body": [],
+    "scope": [
+     "Hydraulic system installation",
+     "Hydraulic, grease and oil lubrication pipework",
+     "Start-up and commissioning",
+     "On-site technical support"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about onsite installation",
+    "seo": {
+     "title": "Onsite Installation in Dammam, Saudi Arabia",
+     "description": "Installation, commissioning and technical support at your site. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "hydraulic-oil-flushing",
+   "sort": 4,
+   "data": {
+    "title": "Hydraulic Oil Flushing",
+    "summary": "Flushing of hydraulic and lubrication pipework to clear contamination.",
+    "icon": "waves",
+    "image": "/uploads/plant.jpg",
+    "imageAlt": "Hydraulic Oil Flushing",
+    "heroImage": "/uploads/gauges.jpg",
+    "overview": "New, repaired or contaminated pipework can carry debris straight into pumps and valves. Flushing clears the lines before the system runs under load.",
+    "body": [],
+    "scope": [
+     "Hydraulic pipework flushing",
+     "Grease and oil lubrication lines",
+     "New installations before start-up",
+     "Systems returning from repair"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic oil flushing",
+    "seo": {
+     "title": "Hydraulic Oil Flushing in Dammam, Saudi Arabia",
+     "description": "Flushing of hydraulic and lubrication pipework to clear contamination. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "hydraulic-oil-filtration",
+   "sort": 5,
+   "data": {
+    "title": "Hydraulic Oil Filtration",
+    "summary": "Oil filtration and purification with portable units.",
+    "icon": "funnel",
+    "image": "/uploads/pi-filter.jpg",
+    "imageAlt": "Hydraulic Oil Filtration",
+    "heroImage": "/uploads/gauges.jpg",
+    "overview": "Clean oil protects every component it touches. We filter hydraulic oil using mobile filtration units, designed and manufactured by our own team.",
+    "body": [],
+    "scope": [
+     "Mobile filtration units",
+     "Filtration of oil in service",
+     "Filter elements and housings",
+     "Oil purification"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic oil filtration",
+    "seo": {
+     "title": "Hydraulic Oil Filtration in Dammam, Saudi Arabia",
+     "description": "Oil filtration and purification with portable units. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "pump-motor-valve-repair",
+   "sort": 6,
+   "data": {
+    "title": "Repair of Pump, Motor and Valves",
+    "summary": "Repair and testing of hydraulic pumps, motors and valves.",
+    "icon": "cog",
+    "image": "/uploads/pi3.jpg",
+    "imageAlt": "Repair of Pump, Motor and Valves",
+    "heroImage": "/uploads/press.jpg",
+    "overview": "Pumps, motors and valves decide how a hydraulic system performs. We diagnose the fault, repair the component and test it, and supply related spare parts where they are needed.",
+    "body": [],
+    "scope": [
+     "Hydraulic pump repair",
+     "Hydraulic motor repair",
+     "Valve repair",
+     "Component testing and spare parts"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about repair of pump, motor and valves",
+    "seo": {
+     "title": "Hydraulic Pump, Motor & Valve Repair, Dammam",
+     "description": "Repair and testing of hydraulic pumps, motors and valves. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "hydraulic-hose-supply-crimping",
+   "sort": 7,
+   "data": {
+    "title": "Hydraulic Hose Supply and Crimping",
+    "summary": "Hydraulic hoses and fittings, supplied and crimped to length.",
+    "icon": "cable",
+    "image": "/uploads/pi7.jpg",
+    "imageAlt": "Hydraulic Hose Supply and Crimping",
+    "heroImage": "/uploads/winch.jpg",
+    "overview": "We supply hydraulic hose and fittings and crimp assemblies to the length and end connections your equipment needs.",
+    "body": [],
+    "scope": [
+     "Hydraulic hose supply",
+     "Hose crimping",
+     "End fittings and adaptors",
+     "Replacement hose assemblies"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic hose supply and crimping",
+    "seo": {
+     "title": "Hydraulic Hose Supply & Crimping, Dammam",
+     "description": "Hydraulic hoses and fittings, supplied and crimped to length. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "hydraulic-seals",
+   "sort": 8,
+   "data": {
+    "title": "Hydraulic Seals",
+    "summary": "Custom hydraulic seal manufacturing, including non-standard sizes.",
+    "icon": "seal",
+    "image": "/uploads/pi5.jpg",
+    "imageAlt": "Hydraulic Seals",
+    "heroImage": "/uploads/tooling.jpg",
+    "overview": "When a standard seal does not fit, we make one that does. Our CNC seal machine produces custom and non-standard hydraulic seals, alongside the ranges we supply.",
+    "body": [],
+    "scope": [
+     "Custom hydraulic seal manufacturing",
+     "Non-standard sizes and profiles",
+     "CNC seal machining",
+     "Standard seal supply"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic seals",
+    "seo": {
+     "title": "Custom Hydraulic Seals in Dammam",
+     "description": "Custom hydraulic seal manufacturing, including non-standard sizes. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "service",
+   "slug": "rental",
+   "sort": 9,
+   "data": {
+    "title": "Rental",
+    "summary": "Hydraulic equipment on rental for shutdowns, projects and breakdowns.",
+    "icon": "calendar",
+    "image": "/uploads/facility.jpg",
+    "imageAlt": "Rental",
+    "heroImage": "/uploads/port.jpg",
+    "overview": "Sometimes you need the equipment only for the job in hand. Ask us what is available on rental, tell us your dates and location, and we will confirm the right option.",
+    "body": [],
+    "scope": [
+     "Short-term project cover",
+     "Shutdown and turnaround support",
+     "Cover while your unit is being repaired"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about rental",
+    "seo": {
+     "title": "Hydraulic Equipment Rental in Dammam",
+     "description": "Hydraulic equipment on rental for shutdowns, projects and breakdowns. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "product",
+   "slug": "hydraulic-cylinders",
+   "sort": 0,
+   "data": {
+    "title": "Hydraulic Cylinders",
+    "summary": "Hydraulic cylinders designed and manufactured to your application.",
+    "icon": "cylinder",
+    "image": "/uploads/pi12.jpg",
+    "imageAlt": "Hydraulic Cylinders",
+    "heroImage": "/uploads/machine.jpg",
+    "overview": "We design and manufacture hydraulic cylinders around the load, stroke and mounting your equipment calls for. Tubes, rods and end fittings are supplied alongside complete cylinders.",
+    "body": [],
+    "scope": [
+     "Custom-built cylinders",
+     "Cylinder tubes and chromed rods",
+     "End fittings and mountings",
+     "Repair and re-certification"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic cylinders",
+    "seo": {
+     "title": "Hydraulic Cylinders in Dammam, Saudi Arabia",
+     "description": "Hydraulic cylinders designed and manufactured to your application. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "product",
+   "slug": "hydraulic-power-unit",
+   "sort": 1,
+   "data": {
+    "title": "Hydraulic Power Unit",
+    "summary": "Engine or electric motor driven power packs, built for your system.",
+    "icon": "gauge",
+    "image": "/uploads/pi-hpu.jpg",
+    "imageAlt": "Hydraulic Power Unit",
+    "heroImage": "/uploads/plant.jpg",
+    "overview": "We design, manufacture, install and commission hydraulic power units driven by an engine or an electric motor, with the valves and controls the system needs.",
+    "body": [],
+    "scope": [
+     "Electric motor driven units",
+     "Engine driven units",
+     "Control valve stands",
+     "Installation, start-up and commissioning"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic power unit",
+    "seo": {
+     "title": "Hydraulic Power Unit in Dammam, Saudi Arabia",
+     "description": "Engine or electric motor driven power packs, built for your system. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "product",
+   "slug": "control-panel",
+   "sort": 2,
+   "data": {
+    "title": "Control Panel",
+    "summary": "Control panels for hydraulic systems, with the valves to match.",
+    "icon": "sliders",
+    "image": "/uploads/pi11.jpg",
+    "imageAlt": "Control Panel",
+    "heroImage": "/uploads/assembly.jpg",
+    "overview": "Control panels bring the operation of a hydraulic system to one place. We build them to suit the machine, the operator and the working environment.",
+    "body": [],
+    "scope": [
+     "Panels for hydraulic power units",
+     "Directional control valves",
+     "Operator control layout",
+     "Built to your system"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about control panel",
+    "seo": {
+     "title": "Control Panel in Dammam, Saudi Arabia",
+     "description": "Control panels for hydraulic systems, with the valves to match. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "product",
+   "slug": "custom-manifolds",
+   "sort": 3,
+   "data": {
+    "title": "Custom Manifolds",
+    "summary": "Manifold blocks that combine valves and flow paths in one compact unit.",
+    "icon": "blocks",
+    "image": "/uploads/pi1.jpg",
+    "imageAlt": "Custom Manifolds",
+    "heroImage": "/uploads/press.jpg",
+    "overview": "A custom manifold replaces separate pipework and fittings with one machined block. The result is a more compact circuit with fewer connections.",
+    "body": [],
+    "scope": [
+     "Custom manifold blocks",
+     "Cartridge valve integration",
+     "Compact circuit design",
+     "Matched to your power unit"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about custom manifolds",
+    "seo": {
+     "title": "Custom Manifolds in Dammam, Saudi Arabia",
+     "description": "Manifold blocks that combine valves and flow paths in one compact unit. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "product",
+   "slug": "hydraulic-hose",
+   "sort": 4,
+   "data": {
+    "title": "Hydraulic Hose",
+    "summary": "Hoses, fittings and crimped assemblies for hydraulic equipment.",
+    "icon": "cable",
+    "image": "/uploads/pi7.jpg",
+    "imageAlt": "Hydraulic Hose",
+    "heroImage": "/uploads/winch.jpg",
+    "overview": "We supply hydraulic hose, fittings and finished assemblies for industrial, mobile, marine and rig equipment, crimped to the length you need.",
+    "body": [],
+    "scope": [
+     "Hydraulic hose",
+     "Fittings and end connections",
+     "Crimped assemblies",
+     "Flexible metal hose"
+    ],
+    "faq": [],
+    "ctaTitle": "Ask us about hydraulic hose",
+    "seo": {
+     "title": "Hydraulic Hose in Dammam, Saudi Arabia",
+     "description": "Hoses, fittings and crimped assemblies for hydraulic equipment. Eram Hydraulics, ISO 9001-2015 certified, Dammam, Saudi Arabia.",
+     "image": "",
+     "noindex": false
+    }
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 0,
+   "data": {
+    "title": "Our facility in Second Industrial City, Dammam",
+    "image": "/uploads/facility.jpg",
+    "category": "facility",
+    "wide": true,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 1,
+   "data": {
+    "title": "The main workshop floor, Dammam",
+    "image": "/uploads/g16.jpg",
+    "category": "workshop",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 2,
+   "data": {
+    "title": "Workshop with jib crane and test area",
+    "image": "/uploads/g17.jpg",
+    "category": "workshop",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 3,
+   "data": {
+    "title": "Machining in the workshop",
+    "image": "/uploads/g08.jpg",
+    "category": "workshop",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 4,
+   "data": {
+    "title": "Workshop inauguration tour",
+    "image": "/uploads/g10.jpg",
+    "category": "workshop",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 5,
+   "data": {
+    "title": "Hydraulic power unit and dock leveller",
+    "image": "/uploads/pi16.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 6,
+   "data": {
+    "title": "Hydraulic cylinder, tubes and rods",
+    "image": "/uploads/pi12.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 7,
+   "data": {
+    "title": "Filtration unit and road blocker",
+    "image": "/uploads/pi15.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 8,
+   "data": {
+    "title": "Cartridge valves and manifold blocks",
+    "image": "/uploads/pi1.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 9,
+   "data": {
+    "title": "Hydraulic hoses and fittings",
+    "image": "/uploads/pi7.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 10,
+   "data": {
+    "title": "Hydraulic seals",
+    "image": "/uploads/pi5.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 11,
+   "data": {
+    "title": "Hydraulic pumps and motors",
+    "image": "/uploads/pi3.jpg",
+    "category": "products",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 12,
+   "data": {
+    "title": "The team at the new facility inauguration",
+    "image": "/uploads/g15.jpg",
+    "category": "team",
+    "wide": true,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 13,
+   "data": {
+    "title": "Inauguration of the new facility",
+    "image": "/uploads/g12.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 14,
+   "data": {
+    "title": "Ribbon cutting, Second Industrial City",
+    "image": "/uploads/g13.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 15,
+   "data": {
+    "title": "Workshop inauguration",
+    "image": "/uploads/g07.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 16,
+   "data": {
+    "title": "Opening of the showroom, as Hydrofit",
+    "image": "/uploads/g06.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 17,
+   "data": {
+    "title": "Company cricket team",
+    "image": "/uploads/g05.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 18,
+   "data": {
+    "title": "Company football team",
+    "image": "/uploads/g11.jpg",
+    "category": "team",
+    "wide": false,
+    "home": true
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 19,
+   "data": {
+    "title": "Offshore and marine hydraulics",
+    "image": "/uploads/platform.jpg",
+    "category": "field",
+    "wide": true,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 20,
+   "data": {
+    "title": "Cargo and deck cranes",
+    "image": "/uploads/ev3.jpg",
+    "category": "field",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 21,
+   "data": {
+    "title": "Mining equipment",
+    "image": "/uploads/ev2.jpg",
+    "category": "field",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 22,
+   "data": {
+    "title": "Heavy vehicle maintenance",
+    "image": "/uploads/ev1.jpg",
+    "category": "field",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 23,
+   "data": {
+    "title": "Industrial production lines",
+    "image": "/uploads/ev.jpg",
+    "category": "field",
+    "wide": false,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 24,
+   "data": {
+    "title": "Rig mast and pipe handling",
+    "image": "/uploads/mast.jpg",
+    "category": "field",
+    "wide": true,
+    "home": false
+   }
+  },
+  {
+   "type": "gallery",
+   "slug": "",
+   "sort": 25,
+   "data": {
+    "title": "Hydraulic deck winch",
+    "image": "/uploads/winch.jpg",
+    "category": "field",
+    "wide": false,
+    "home": false
+   }
+  }
+ ]
+}
